@@ -1,7 +1,31 @@
-![BaianaNPC](https://github.com/lluckymou/BahiaMod/blob/master/Wiki/Baiana.png?raw=true "Baiana NPC")
-*<br>For the Baiana NPC to spawn you need to craft a [Wooden Berimbau](#wooden-berimbau) and have a [Suitable House](https://terraria.gamepedia.com/House)*
-<br>The Baiana grants to the player "Capoeira Lessons", which are tasks that can be completed throughout your normal Terraria run, with simple things such as defeating bosses and crafting summoner staffs.
+>![BaianaNPC](https://github.com/lluckymou/BahiaMod/blob/master/Wiki/Baiana.png?raw=true "Baiana NPC")
+<br>**HP:** 250<br>**Defense:** 10<br>**Knockback Resistance:** 50%
 
+For the Baiana NPC to spawn you need to craft a [Wooden Berimbau](#wooden-berimbau) and have a [Suitable House](https://terraria.gamepedia.com/House)
+
+The Baiana grants to the player "Capoeira Lessons", which are tasks that can be completed throughout your normal Terraria run, with simple things such as defeating bosses and crafting summoner staffs.
+
+## Names
+> Marileide
+
+> Maria Redonda
+
+> Dandara
+
+> Abá
+
+## Phrases
+> You should visit my Bahia someday... It's breath-taking
+
+> Take care of the oceans. You don't want to anger Yemoja, do you?
+
+> What about increasing your capoeira skills?
+
+> I know you want to interact with the realm of the Orishas, but before that I have to prepare you for such responsibility
+
+> Do you want some Acarajé my king? I've got some delicious dishes if you want to
+
+## Sold Items
 | Items         | Condition     | Cost  |
 | ------------- |:-------------:| -----:|
 **[Blinkroot Seeds](https://terraria.gamepedia.com/Blinkroot_Seeds)** | *No special conditions*
@@ -17,3 +41,9 @@
 **[Offering](#offering)** | *No special conditions*
 **[Gray Cord](#gray-cord)** | *Have defeated the [Eye of Cthulhu](https://terraria.gamepedia.com/Eye_of_Cthulhu)*
 **[Otherworldly Essence](#otherworldly-essence)** | *Having an unequipped [Red Cord](#red-cord)*
+
+## Trivia
+TODO
+
+## Capoeira Lessons
+[Progression](../Cords)

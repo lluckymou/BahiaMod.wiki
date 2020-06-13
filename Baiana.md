@@ -38,7 +38,7 @@ The Baiana grants to the player "Capoeira Lessons", which are tasks that can be 
 ![Fireblossom_Seeds](https://github.com/lluckymou/BahiaMod/blob/master/Items/Pandeiro.png?raw=true) | **[Pandeiro](Pandeiro)** | *Having defeated the [Wall of Flesh](https://terraria.gamepedia.com/Wall_of_Flesh)*
 ![Specular_Fish](https://github.com/lluckymou/BahiaMod/blob/master/Wiki/Specular_Fish.png?raw=true) | **[Specular Fish](https://terraria.gamepedia.com/Specular_Fish)** | *It's nightime*
 ![Cooked_Shrimp](https://github.com/lluckymou/BahiaMod/blob/master/Wiki/Cooked_Shrimp.png?raw=true) | **[Cooked Shrimp](https://terraria.gamepedia.com/Cooked_Shrimp)** | *No special conditions*
-![Offering](https://github.com/lluckymou/BahiaMod/blob/master/Items/Consumable/Offering.png?raw=true) | **[Offering](Offerings#offering)** | *No special conditions*
+![Offering](https://github.com/lluckymou/BahiaMod/blob/master/Items/Consumable/Offering.png?raw=true) | **[Offering](Offering)** | *No special conditions*
 ![GrayCord](https://github.com/lluckymou/BahiaMod/blob/master/Items/Accessories/GrayCord.png?raw=true) | **[Gray Cord](Cords#gray-cord)** | *Have defeated the [Eye of Cthulhu](https://terraria.gamepedia.com/Eye_of_Cthulhu)*
 ![OtherworldlyEssence](https://github.com/lluckymou/BahiaMod/blob/master/Items/OtherworldlyEssence.png?raw=true) | **[Otherworldly Essence](Otherworldly-Essence)** | *Having an unequipped [Red Cord](#red-cord)*
 

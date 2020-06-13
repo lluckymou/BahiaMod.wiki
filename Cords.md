@@ -12,8 +12,8 @@ Bought from the [Baiana NPC](Baiana) after defeating the [Eye of Cthulhu](https:
 **<br>Grants the "ginga" (sway) of Capoeira <br> 5% increased minion damage and movement speed**
 
 
-Obtained after completing the first "Capoeira Lesson": Killing the [Eater of Worlds](https://terraria.gamepedia.com/Eater_of_Worlds) or [Brain of Cthulhu](https://terraria.gamepedia.com/Brain_of_Cthulhu) and having a Berimbau in hands to trade for a [better one](Masters-Berimbau).
-<br>Extra item upon lesson completion: [Master's Berimbau](Masters-Berimbau).
+Obtained after completing the first "Capoeira Lesson": Killing the [Eater of Worlds](https://terraria.gamepedia.com/Eater_of_Worlds) or [Brain of Cthulhu](https://terraria.gamepedia.com/Brain_of_Cthulhu) and having a Berimbau in hands to trade for a [better one](Master's-Berimbau).
+<br>Extra item upon lesson completion: [Master's Berimbau](Master's-Berimbau).
 
 ## Blue Cord
 > ![BlueCord](https://raw.githubusercontent.com/lluckymou/BahiaMod/master/Items/Accessories/BlueCord.png?raw=true "Blue Cord")

@@ -3,7 +3,7 @@
 <br><br>Damage: 7
 <br>[Knockback](https://terraria.gamepedia.com/Knockback): 2
 <br>[Use Time](https://terraria.gamepedia.com/Use_time): 45 *(Very Slow)*
-<br>Sell Value: 40 Copper
+<br>Sell Value: 40 Copper ![CopperCoin](https://github.com/lluckymou/BahiaMod/blob/master/Wiki/Copper_Coin.png?raw=true)
 
 ## Source:
 | Icon  | Material      | Qnt.  |

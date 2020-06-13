@@ -1,7 +1,7 @@
 >![AngrySpirit](https://github.com/lluckymou/BahiaMod/blob/master/Wiki/AngrySpirit.png?raw=true "Angry Spirit")
 <br>**HP:** 90<br>**Defense:** 5<br>**Knockback Resistance:** 50%
 
-The Angry Spirit is summoned when eating an [Offering](#offering). It has 90HP and curses the player with a few seconds of Slowness debuff when spawned.
+The Angry Spirit is summoned when eating an [Offering](Offering). It has 90HP and curses the player with a few seconds of Slowness debuff when spawned.
 
 ## Trivia
 Its sprite was based off a common depiction of [Eshu](https://en.wikipedia.org/wiki/Eshu).
@@ -9,5 +9,5 @@ Its sprite was based off a common depiction of [Eshu](https://en.wikipedia.org/w
 ## Drops
 | Icon  | Drops         | Qnt.  |
 |:-----:| ------------- | -----:|
-![OtherworldlyEssence](https://github.com/lluckymou/BahiaMod/blob/master/Items/OtherworldlyEssence.png?raw=true) | **[Otherworldly Essence](#otherworldly-essence)** | 1
+![OtherworldlyEssence](https://github.com/lluckymou/BahiaMod/blob/master/Items/OtherworldlyEssence.png?raw=true) | **[Otherworldly Essence](Otherworldly-Essence)** | 1
 ![SilverCoin](https://github.com/lluckymou/BahiaMod/blob/master/Wiki/Silver_Coin.png?raw=true) | **[Silver Coin](https://terraria.gamepedia.com/Coins)** | 5

@@ -3,7 +3,7 @@
 <br><br>Damage: 18
 <br>[Knockback](https://terraria.gamepedia.com/Knockback): 0
 <br>[Use Time](https://terraria.gamepedia.com/Use_time): 25 *(Fast)*
-<br>Sell Value: 52 Silver
+<br>Sell Value: 52 Silver ![SilverCoin](https://github.com/lluckymou/BahiaMod/blob/master/Wiki/Silver_Coin.png?raw=true)
 
-### Source:
-[Green Cord](#green-cord)
+## Source:
+[Green Cord](Cords#green-cord)

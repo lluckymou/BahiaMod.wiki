@@ -4,3 +4,6 @@
 <br>[Knockback](https://terraria.gamepedia.com/Knockback): 0
 <br>[Use Time](https://terraria.gamepedia.com/Use_time): 15 *(Very Fast)*
 <br>Sell Value: 1 Gold 83 Silver
+
+### Source:
+[Brown Cord](#brown-cord)

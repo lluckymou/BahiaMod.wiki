@@ -37,4 +37,4 @@ This mod revolves around the [Baiana NPC](#baiana), which will present you with 
 > ![RedCord](https://raw.githubusercontent.com/lluckymou/BahiaMod/master/Items/Accessories/RedCord.png?raw=true "Red Cord")
 **<br>Grants the "ginga" (sway) of Capoeira <br> 15% increased minion damage and movement speed<br>Increases your max number of minions by 1**
 *<br><br>Obtained after completing the last "Capoeira Lesson": Killing the [Plantera](https://terraria.gamepedia.com/Plantera)*.
-**<br><br>Grants the player access to [Otherworldly Essence](#otherworldly-essence)**
+**<br>Grants the player access to [Otherworldly Essence](#otherworldly-essence)**

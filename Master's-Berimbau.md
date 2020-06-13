@@ -5,5 +5,5 @@
 <br>[Use Time](https://terraria.gamepedia.com/Use_time): 45 *(Very Slow)*
 <br>Sell Value: 26 Silver
 
-### Source:
+## Source:
 [Orange Cord](#orange-cord)

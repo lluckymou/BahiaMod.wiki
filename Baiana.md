@@ -1,7 +1,7 @@
 >![BaianaNPC](https://github.com/lluckymou/BahiaMod/blob/master/Wiki/Baiana.png?raw=true "Baiana NPC")
 <br>**HP:** 250<br>**Defense:** 10<br>**Knockback Resistance:** 50%
 
-For the Baiana NPC to spawn you need to craft a [Wooden Berimbau](#wooden-berimbau) and have a [Suitable House](https://terraria.gamepedia.com/House)
+For the Baiana NPC to spawn you need to craft a [Wooden Berimbau](Wooden-Berimbau) and have a [Suitable House](https://terraria.gamepedia.com/House)
 
 The Baiana grants to the player "Capoeira Lessons", which are tasks that can be completed throughout your normal Terraria run, with simple things such as defeating bosses and crafting summoner staffs.
 
@@ -35,12 +35,12 @@ The Baiana grants to the player "Capoeira Lessons", which are tasks that can be 
 ![Shiverthorn_Seeds](https://github.com/lluckymou/BahiaMod/blob/master/Wiki/Shiverthorn_Seeds.png?raw=true) | **[Shiverthorn Seeds](https://terraria.gamepedia.com/Shiverthorn_Seeds)** | *Have reached wave 15 at the [Frost Moon](https://terraria.gamepedia.com/Frost_Moon)*
 ![Deathweed_Seeds](https://github.com/lluckymou/BahiaMod/blob/master/Wiki/Deathweed_Seeds.png?raw=true) | **[Deathweed Seeds](https://terraria.gamepedia.com/Deathweed_Seeds)** | *Have defeated the [Eater of Worlds](https://terraria.gamepedia.com/Eater_of_Worlds) or [Brain of Cthulhu](https://terraria.gamepedia.com/Brain_of_Cthulhu)*
 ![Fireblossom_Seeds](https://github.com/lluckymou/BahiaMod/blob/master/Wiki/Fireblossom_Seeds.png?raw=true) | **[Fireblossom Seeds](https://terraria.gamepedia.com/Fireblossom_Seeds)** | *Having defeated the [Wall of Flesh](https://terraria.gamepedia.com/Wall_of_Flesh)*
-![Fireblossom_Seeds](https://github.com/lluckymou/BahiaMod/blob/master/Items/Pandeiro.png?raw=true) | **[Pandeiro](#pandeiro)** | *Having defeated the [Wall of Flesh](https://terraria.gamepedia.com/Wall_of_Flesh)*
+![Fireblossom_Seeds](https://github.com/lluckymou/BahiaMod/blob/master/Items/Pandeiro.png?raw=true) | **[Pandeiro](Pandeiro)** | *Having defeated the [Wall of Flesh](https://terraria.gamepedia.com/Wall_of_Flesh)*
 ![Specular_Fish](https://github.com/lluckymou/BahiaMod/blob/master/Wiki/Specular_Fish.png?raw=true) | **[Specular Fish](https://terraria.gamepedia.com/Specular_Fish)** | *It's nightime*
 ![Cooked_Shrimp](https://github.com/lluckymou/BahiaMod/blob/master/Wiki/Cooked_Shrimp.png?raw=true) | **[Cooked Shrimp](https://terraria.gamepedia.com/Cooked_Shrimp)** | *No special conditions*
-![Offering](https://github.com/lluckymou/BahiaMod/blob/master/Items/Consumable/Offering.png?raw=true) | **[Offering](#offering)** | *No special conditions*
-![GrayCord](https://github.com/lluckymou/BahiaMod/blob/master/Items/Accessories/GrayCord.png?raw=true) | **[Gray Cord](#gray-cord)** | *Have defeated the [Eye of Cthulhu](https://terraria.gamepedia.com/Eye_of_Cthulhu)*
-![OtherworldlyEssence](https://github.com/lluckymou/BahiaMod/blob/master/Items/OtherworldlyEssence.png?raw=true) | **[Otherworldly Essence](#otherworldly-essence)** | *Having an unequipped [Red Cord](#red-cord)*
+![Offering](https://github.com/lluckymou/BahiaMod/blob/master/Items/Consumable/Offering.png?raw=true) | **[Offering](Offering)** | *No special conditions*
+![GrayCord](https://github.com/lluckymou/BahiaMod/blob/master/Items/Accessories/GrayCord.png?raw=true) | **[Gray Cord](Cords#gray-cord)** | *Have defeated the [Eye of Cthulhu](https://terraria.gamepedia.com/Eye_of_Cthulhu)*
+![OtherworldlyEssence](https://github.com/lluckymou/BahiaMod/blob/master/Items/OtherworldlyEssence.png?raw=true) | **[Otherworldly Essence](Otherworldly-Essence)** | *Having an unequipped [Red Cord](#red-cord)*
 
 ## Trivia
 The sprite, names and the fact she calls you "her king" is a reference to a [Baiana do Acarajé](https://pt.wikipedia.org/wiki/Baiana_do_acaraj%C3%A9) *(Portuguese only)*

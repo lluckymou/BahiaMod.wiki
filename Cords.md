@@ -5,15 +5,15 @@ This mod revolves around the [Baiana NPC](Baiana), which will present you with Q
 **<br>Grants the "ginga" (sway) of Capoeira <br> 2% increased minion damage and movement speed**
 
 
-Bought from the [Baiana NPC](#baiana) after defeating the [Eye of Cthulhu](https://terraria.gamepedia.com/Eye_of_Cthulhu).
+Bought from the [Baiana NPC](Baiana) after defeating the [Eye of Cthulhu](https://terraria.gamepedia.com/Eye_of_Cthulhu).
 
 ## Orange Cord
 > ![OrangeCord](https://raw.githubusercontent.com/lluckymou/BahiaMod/master/Items/Accessories/OrangeCord.png?raw=true "Orange Cord")
 **<br>Grants the "ginga" (sway) of Capoeira <br> 5% increased minion damage and movement speed**
 
 
-Obtained after completing the first "Capoeira Lesson": Killing the [Eater of Worlds](https://terraria.gamepedia.com/Eater_of_Worlds) or [Brain of Cthulhu](https://terraria.gamepedia.com/Brain_of_Cthulhu) and having a Berimbau in hands to trade for a [better one](#masters-berimbau).
-<br>Extra item upon lesson completion: [Master's Berimbau](#masters-berimbau).
+Obtained after completing the first "Capoeira Lesson": Killing the [Eater of Worlds](https://terraria.gamepedia.com/Eater_of_Worlds) or [Brain of Cthulhu](https://terraria.gamepedia.com/Brain_of_Cthulhu) and having a Berimbau in hands to trade for a [better one](Weapons#masters-berimbau).
+<br>Extra item upon lesson completion: [Master's Berimbau](Weapons#masters-berimbau).
 
 ## Blue Cord
 > ![BlueCord](https://raw.githubusercontent.com/lluckymou/BahiaMod/master/Items/Accessories/BlueCord.png?raw=true "Blue Cord")
@@ -21,7 +21,7 @@ Obtained after completing the first "Capoeira Lesson": Killing the [Eater of Wor
 
 
 Obtained after completing the second "Capoeira Lesson": Having a [Hornet Staff](https://terraria.gamepedia.com/Hornet_Staff) in hands to show to the NPC.
-<br>Extra item upon lesson completion: [Atabaque](#atabaque).
+<br>Extra item upon lesson completion: [Atabaque](Weapons#atabaque).
 
 ## Green Cord
 > ![GreenCord](https://raw.githubusercontent.com/lluckymou/BahiaMod/master/Items/Accessories/GreenCord.png?raw=true "Green Cord")
@@ -43,7 +43,7 @@ Obtained after completing the fourth "Capoeira Lesson": Defeating the [Wall of F
 
 
 Obtained after completing the fifth "Capoeira Lesson": Killing one of the [Mech Bosses](https://terraria.gamepedia.com/Mechanical_bosses).
-<br>Extra item upon lesson completion: [Atabaque Da Roda](#atabaque-da-roda).
+<br>Extra item upon lesson completion: [Atabaque Da Roda](Weapons#atabaque-da-roda).
 
 ## Red Cord
 > ![RedCord](https://raw.githubusercontent.com/lluckymou/BahiaMod/master/Items/Accessories/RedCord.png?raw=true "Red Cord")

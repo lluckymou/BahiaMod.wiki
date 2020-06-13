@@ -1,10 +1,4 @@
-### Offering
->![Offering](https://github.com/lluckymou/BahiaMod/blob/master/Items/Consumable/Offering.png?raw=true "Offering")
-**<br>Offering to the Orishas<br>Do not eat**
-*<br><br>Sold by the [Baiana NPC](#baiana) for 60 Silver*
-*<br>If eaten summons an [Angry Spirit](#angry-spirit)*
-*<br>Can be used to craft other types of offering and grow seeds with the use of the [Eshu Carpet](#eshu-carpet)*
-
+## [Offering](Offering)
 ### Oblation for Iansã
 >![OblationForIansa](https://github.com/lluckymou/BahiaMod/blob/master/Items/Consumable/OblationForIansa.png?raw=true "Oblation for Iansã")
 **<br>Sends prayers directly to Oya<br>Manipulates strong desert winds**

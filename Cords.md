@@ -51,3 +51,6 @@ Obtained after completing the fifth "Capoeira Lesson": Killing one of the [Mech 
 
 Obtained after completing the last "Capoeira Lesson": Killing the [Plantera](https://terraria.gamepedia.com/Plantera).
 **<br>Grants the player access to [Otherworldly Essence](#otherworldly-essence)**
+
+## Trivia
+In the [Capoeira](https://en.wikipedia.org/wiki/Capoeira) world, like many martial arts, your skill level is demarcated by using something around your waist (in this case, ropes/cords).

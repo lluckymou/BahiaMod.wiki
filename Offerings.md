@@ -1,5 +1,5 @@
 * [Offering](Offering)
-* [Oblation for Iansã](Offering)
+* [Oblation for Iansã](Oblation-for-Iansã)
 * [Oblation for Olorum](Oblation-for-Olorum)
 * [Oblation for Iemanjá](Oblation-for-Iemanjá)
 * [Oblation for Oxumaré](Oblation-for-Oxumaré)

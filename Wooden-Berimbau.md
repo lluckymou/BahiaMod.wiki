@@ -12,4 +12,4 @@
 | ![Wood](https://github.com/lluckymou/BahiaMod/blob/master/Wiki/Wood.png?raw=true) | [Wood](https://terraria.gamepedia.com/Wood) | 2
 | ![Store Block](https://github.com/lluckymou/BahiaMod/blob/master/Wiki/Stone_Block.png?raw=true) | [Stone Block](https://terraria.gamepedia.com/Stone_Block) | 1
 
-*At [Workbenchs](https://terraria.gamepedia.com/Work_Benches)*.
+*At [Workbenches](https://terraria.gamepedia.com/Work_Benches)*.

@@ -6,4 +6,4 @@
 <br>Sell Value: 26 Silver
 
 ## Source:
-[Orange Cord](#orange-cord)
+[Orange Cord](Cords#orange-cord)

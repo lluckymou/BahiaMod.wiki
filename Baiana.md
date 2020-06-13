@@ -46,4 +46,4 @@ The Baiana grants to the player "Capoeira Lessons", which are tasks that can be 
 The sprite, names and the fact she calls you "her king" is a reference to a [Baiana do Acarajé](https://pt.wikipedia.org/wiki/Baiana_do_acaraj%C3%A9) *(Portuguese only)*
 
 ## Capoeira Lessons
-[Progression](../Cords)
+[Progression](Cords)

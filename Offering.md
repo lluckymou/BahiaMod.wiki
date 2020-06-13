@@ -6,3 +6,5 @@ If eaten summons an [Angry Spirit](Angry-Spirit).
 
 ## Source
 Sold by the [Baiana NPC](Baiana) for 60 Silver ![SilverCoin](https://github.com/lluckymou/BahiaMod/blob/master/Wiki/Silver_Coin.png?raw=true).
+
+## Recipes

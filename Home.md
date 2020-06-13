@@ -5,9 +5,9 @@
 TODO
 
 ## Pages
-* [Cords (Progression)](#progressioncords)
-* [Weapons](#weapons)
-* [NPCs](#npcs)
-* [Tiles](#tiles)
-* [Other](#other)
-* [Offerings](#offering)
+* [Cords (Progression)](Cords)
+* [Weapons](Weapons)
+* [NPCs](NPCs)
+* [Tiles](Tiles)
+* [Other](Other)
+* [Offerings](Offerings)

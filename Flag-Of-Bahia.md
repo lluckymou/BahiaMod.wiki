@@ -1,11 +1,11 @@
->![EshuCarpet](https://github.com/lluckymou/BahiaMod/blob/master/Items/Placeable/EshuCarpet.png?raw=true "Eshu Carpet")
-<br><br>Placed:<br> ![EshuCarpet](https://github.com/lluckymou/BahiaMod/blob/master/Wiki/EshuCarpet.png?raw=true "Eshu Carpet")
-**<br><br>Use this carpet to connect to the Orishas**
+>![EshuCarpet](https://github.com/lluckymou/BahiaMod/blob/master/Items/Placeable/FlagOfBahia.png?raw=true "Flag Of Bahia")
+<br><br>Placed:<br> ![EshuCarpet](https://github.com/lluckymou/BahiaMod/blob/master/Wiki/FlagOfBahia.png?raw=true "Flag Of Bahia")
+**<br><br>Not to be confused with the US' flag**
 
 ## Source
 | Station  | Materials      | Result |
 |:--------:|:--------------:|:------:|
-| ![Workbench](https://github.com/lluckymou/BahiaMod/blob/master/Wiki/Work_Bench.png?raw=true)<br>[Workbenches](https://terraria.gamepedia.com/Work_Benches) | [Silk](https://terraria.gamepedia.com/Silk) x 3<br>[Offering](Offering)<br>[Bottled Water](https://terraria.gamepedia.com/Bottled_Water) | ![Eshu Carpet](https://github.com/lluckymou/BahiaMod/blob/master/Items/Placeable/EshuCarpet.png?raw=true)<br>**Eshu Carpet**
+| ![Workbench](https://github.com/lluckymou/BahiaMod/blob/master/Wiki/Loom.png?raw=true)<br>[Loom](https://terraria.gamepedia.com/Loom) | [Silk](https://terraria.gamepedia.com/Silk) x 10<br>[Any Iron Bar](https://terraria.gamepedia.com/Alternative_crafting_ingredients#Any_Iron_Bar)<br>[Wood](https://terraria.gamepedia.com/Wood) x 4 | ![Flag of Bahia](https://github.com/lluckymou/BahiaMod/blob/master/Items/Placeable/FlagOfBahia.png?raw=true)<br>**Flag Of Bahia**
 
 ## Trivia
 [Flag of Bahia](https://en.wikipedia.org/wiki/Flag_of_Bahia)

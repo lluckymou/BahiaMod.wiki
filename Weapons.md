@@ -11,7 +11,7 @@
 |:-----:| ------------- | -----:|
 | ![Palm Wood](https://github.com/lluckymou/BahiaMod/blob/master/Wiki/Palm_Wood.png?raw=true) | [Palm Wood](https://terraria.gamepedia.com/Palm_Wood) | 15
 | ![Wood](https://github.com/lluckymou/BahiaMod/blob/master/Wiki/Wood.png?raw=true) | [Wood](https://terraria.gamepedia.com/Wood) | 2
-| ![Store Block](https://github.com/lluckymou/BahiaMod/blob/master/Wiki/Stone_Block.png?raw=true) | [Store Block](https://terraria.gamepedia.com/Stone_Block) | 1
+| ![Store Block](https://github.com/lluckymou/BahiaMod/blob/master/Wiki/Stone_Block.png?raw=true) | [Stone Block](https://terraria.gamepedia.com/Stone_Block) | 1
 
 ## Master's Berimbau
 > ![MastersBerimbau](https://raw.githubusercontent.com/lluckymou/BahiaMod/master/Items/Weapons/MastersBerimbau.png?raw=true "Master's Berimbau")

@@ -4,10 +4,10 @@ ___
 
 ___
 - [**Home**](Home)
-- [Cords (Progression)](#)
-- [Weapons](#)
-- [NPCs](#)
-- [Tiles](#)
-- [Other](#)
-- [Offerings](#)
+- [Cords (Progression)](Cords)
+- [Weapons](Weapons)
+- [NPCs](NPCs)
+- [Tiles](Tiles)
+- [Other](Other)
+- [Offerings](Offerings)
 ___

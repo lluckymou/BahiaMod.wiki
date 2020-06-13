@@ -2,6 +2,7 @@
 * [Oblation for Iansã](Offering)
 * [Oblation for Olorum](Oblation-for-Olorum)
 * [Oblation for Iemanjá](Oblation-for-Iemanjá)
+* [Oblation for Oxumaré](Oblation-for-Oxumaré)
 
 ### Oblation for Iansã
 >![OblationForIansa](https://github.com/lluckymou/BahiaMod/blob/master/Items/Consumable/OblationForIansa.png?raw=true "Oblation for Iansã")

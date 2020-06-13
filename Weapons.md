@@ -1,3 +1,8 @@
+* [Wooden Berimbau](Wooden-Berimbau)
+* [Master's Berimbau](Masters-Berimbau)
+* [Atabaque](Atabaque)
+* [Atabaque Da Roda](Atabaque-Da-Roda)
+
 ## Wooden Berimbau
 > ![WoodenBerimbau](https://raw.githubusercontent.com/lluckymou/BahiaMod/master/Items/Weapons/WoodenBerimbau.png?raw=true "Wooden Berimbau")
 **<br>Classic Berimbau similar to those from Salvador, Bahia**

@@ -9,13 +9,13 @@ This mod revolves around the [Baiana NPC](#baiana), which will present you with 
 > ![OrangeCord](https://raw.githubusercontent.com/lluckymou/BahiaMod/master/Items/Accessories/OrangeCord.png?raw=true "Orange Cord")
 **<br>Grants the "ginga" (sway) of Capoeira <br> 5% increased minion damage and movement speed**
 *<br><br>Obtained after completing the first "Capoeira Lesson": Killing the [Eater of Worlds](https://terraria.gamepedia.com/Eater_of_Worlds) or [Brain of Cthulhu](https://terraria.gamepedia.com/Brain_of_Cthulhu) and having a Berimbau in hands to trade for a [better one](#masters-berimbau)*.
-<br><br>Extra item upon lesson completion: [Master's Berimbau](#masters-berimbau).
+<br>Extra item upon lesson completion: [Master's Berimbau](#masters-berimbau).
 
 ### Blue Cord
 > ![BlueCord](https://raw.githubusercontent.com/lluckymou/BahiaMod/master/Items/Accessories/BlueCord.png?raw=true "Blue Cord")
 **<br>Grants the "ginga" (sway) of Capoeira <br> 7% increased minion damage and movement speed**
 *<br><br>Obtained after completing the second "Capoeira Lesson": Having a [Hornet Staff](https://terraria.gamepedia.com/Hornet_Staff) in hands to show to the NPC*.
-<br><br>Extra item upon lesson completion: [Atabaque](#atabaque).
+<br>Extra item upon lesson completion: [Atabaque](#atabaque).
 
 ### Green Cord
 > ![GreenCord](https://raw.githubusercontent.com/lluckymou/BahiaMod/master/Items/Accessories/GreenCord.png?raw=true "Green Cord")
@@ -31,7 +31,7 @@ This mod revolves around the [Baiana NPC](#baiana), which will present you with 
 > ![BrownCord](https://raw.githubusercontent.com/lluckymou/BahiaMod/master/Items/Accessories/BrownCord.png?raw=true "Brown Cord")
 **<br>Grants the "ginga" (sway) of Capoeira <br> 15% increased minion damage and movement speed<br>Increases your max number of minions by 1**
 *<br><br>Obtained after completing the fifth "Capoeira Lesson": Killing one of the [Mech Bosses](https://terraria.gamepedia.com/Mechanical_bosses)*.
-<br><br>Extra item upon lesson completion: [Atabaque Da Roda](#atabaque-da-roda).
+<br>Extra item upon lesson completion: [Atabaque Da Roda](#atabaque-da-roda).
 
 ### Red Cord
 > ![RedCord](https://raw.githubusercontent.com/lluckymou/BahiaMod/master/Items/Accessories/RedCord.png?raw=true "Red Cord")

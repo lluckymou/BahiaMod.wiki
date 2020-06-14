@@ -2,7 +2,7 @@
 First version released to the mod browser.
 ```diff
 ! Angry Spirit now spawns in multiplayer
-! When eating an offering the message "Angry Spirit as Awoken" now appears
+! When eating an offering the message "Angry Spirit has Awoken" now appears
 ```
 
 ## 1.0.1

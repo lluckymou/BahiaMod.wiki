@@ -13,6 +13,6 @@
 |-|-|-|-|
 
 ## Disclaimer
-This mod has no intention to offend anyone. Research was made before its development and if you are Baiano and have any suggestions for the mod I'm completely open to hear them.
+This mod has no intention to offend anyone. Research was made before its development.
 
 Salve o Axé! Viva a Bahia!

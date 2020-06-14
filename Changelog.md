@@ -1,3 +1,10 @@
+## v1.0.4.2
+*Notice: This version lacks proper testing (i.e. a complete summoner playthrough from start to finish), thus being susceptible to big changes.*
+
+```diff
+! Changed Offering's sprite
+```
+
 ## v1.0.4.1
 *Notice: This version lacks proper testing (i.e. a complete summoner playthrough from start to finish), thus being susceptible to big changes.*
 ```diff

@@ -42,8 +42,8 @@ The Baiana grants to the player "Capoeira Lessons", which are tasks that can be 
 ![GrayCord](https://github.com/lluckymou/BahiaMod/blob/master/Items/Accessories/GrayCord.png?raw=true) | [Gray Cord](Cords#gray-cord) | *Have defeated the [Eye of Cthulhu](https://terraria.gamepedia.com/Eye_of_Cthulhu)* | 4 ![GoldCoin](https://github.com/lluckymou/BahiaMod/blob/master/Wiki/Gold_Coin.png?raw=true)
 ![OtherworldlyEssence](https://github.com/lluckymou/BahiaMod/blob/master/Items/OtherworldlyEssence.png?raw=true) | [Otherworldly Essence](Otherworldly-Essence) | *Having an unequipped [Red Cord](#red-cord)* | 2 ![GoldCoin](https://github.com/lluckymou/BahiaMod/blob/master/Wiki/Gold_Coin.png?raw=true)
 
-## Trivia
-The sprite, names and the fact she calls you "her king" is a reference to a [Baiana do Acarajé](https://pt.wikipedia.org/wiki/Baiana_do_acaraj%C3%A9) *(Portuguese only)*
-
 ## Capoeira Lessons
 [Progression](Cords)
+
+## Trivia
+The sprite, names and the fact she calls you "her king" is a reference to a [Baiana do Acarajé](https://pt.wikipedia.org/wiki/Baiana_do_acaraj%C3%A9) *(Portuguese only)*

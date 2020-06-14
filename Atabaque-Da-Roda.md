@@ -6,4 +6,4 @@
 <br>Sell Value: 1 Gold ![GoldCoin](https://github.com/lluckymou/BahiaMod/blob/master/Wiki/Gold_Coin.png?raw=true) 83 Silver ![SilverCoin](https://github.com/lluckymou/BahiaMod/blob/master/Wiki/Silver_Coin.png?raw=true)
 
 ## Source:
-[Brown Cord](Cords#brown-cord)
+[Brown Cord](Brown-Cord)

@@ -5,5 +5,8 @@
 <br>[Use Time](https://terraria.gamepedia.com/Use_time): 25 *(Fast)*
 <br>Sell Value: 52 Silver ![SilverCoin](https://github.com/lluckymou/BahiaMod/blob/master/Wiki/Silver_Coin.png?raw=true)
 
-## Source:
+## Source
 [Green Cord](Green-Cord)
+
+## Trivia
+[Atabaque](https://en.wikipedia.org/wiki/Atabaque)

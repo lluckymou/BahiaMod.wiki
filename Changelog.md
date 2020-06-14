@@ -1,5 +1,7 @@
 ## 1.0.2
-First public pre-release (lacks further testing).
+First public release.
+<br>*Notice: This version lacks proper testing (i.e. a complete summoner playthrough from start to finish), thus being susceptible to big changes.*
+
 ```diff
 ! Angry Spirit now spawns in multiplayer
 ! When eating an offering the message "Angry Spirit has Awoken" now appears

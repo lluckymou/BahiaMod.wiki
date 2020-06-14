@@ -1,7 +1,13 @@
+## v1.0.3
+*Notice: This version lacks proper testing (i.e. a complete summoner playthrough from start to finish), thus being susceptible to big changes.*
+```diff
+! The Berimbaus' use animation changed from "EatingUsing" to "HoldingOut"
+! The textures of Berimbau, Master's Berimbau, Atabaque, Atabaque Da Roda, and Pandeiro were scaled by a factor of 2x
+```
+
 ## v1.0.2
 First public release.
 <br>*Notice: This version lacks proper testing (i.e. a complete summoner playthrough from start to finish), thus being susceptible to big changes.*
-
 ```diff
 ! Angry Spirit now spawns in multiplayer
 ! When eating an offering the message "Angry Spirit has Awoken" now appears

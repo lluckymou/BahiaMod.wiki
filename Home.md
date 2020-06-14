@@ -11,7 +11,7 @@
 |![GreenCord](https://github.com/lluckymou/BahiaMod/blob/master/Items/Accessories/GreenCord.png?raw=true)<br>[Progression (Cords)](Cords)|![Oblation](https://github.com/lluckymou/BahiaMod/blob/master/Items/Consumable/Offering.png?raw=true)<br>[Offerings](Offerings)|
 |-|-|
 
-|![Baiana](https://github.com/lluckymou/BahiaMod/blob/master/NPCs/Baiana_Head.png?raw=true)<br>[NPCs](NPCs)|![Atabaque](https://github.com/lluckymou/BahiaMod/blob/master/Items/Weapons/Atabaque.png?raw=true)<br>[Weapons](Weapons)|![EshuCarpet](https://github.com/lluckymou/BahiaMod/blob/master/Items/Placeable/EshuCarpet.png?raw=true)<br>[Tiles](Tiles)|![OtherworldlyEssence](https://github.com/lluckymou/BahiaMod/blob/master/Items/OtherworldlyEssence.png?raw=true)<br>[Other](Other)|
+|![Baiana](https://github.com/lluckymou/BahiaMod/blob/master/NPCs/Baiana_Head.png?raw=true)<br>[NPCs](NPCs)|<img src="https://github.com/lluckymou/BahiaMod/blob/master/Items/Weapons/Atabaque.png?raw=true" height="28"/><br>[Weapons](Weapons)|<img src="https://github.com/lluckymou/BahiaMod/raw/master/Items/Placeable/FlagOfBahia.png?raw=true" height="28"/><br>[Tiles](Tiles)|<img src="https://github.com/lluckymou/BahiaMod/blob/master/Items/OtherworldlyEssence.png?raw=true" height="28"/><br>[Other](Other)|
 |-|-|-|-|
 
 ## Disclaimer

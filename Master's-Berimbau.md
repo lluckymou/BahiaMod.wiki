@@ -5,5 +5,8 @@
 <br>[Use Time](https://terraria.gamepedia.com/Use_time): 45 *(Very Slow)*
 <br>Sell Value: 26 Silver ![SilverCoin](https://github.com/lluckymou/BahiaMod/blob/master/Wiki/Silver_Coin.png?raw=true)
 
-## Source:
+## Source
 [Orange Cord](Orange-Cord)
+
+## Trivia
+[Berimbau](https://en.wikipedia.org/wiki/Berimbau)

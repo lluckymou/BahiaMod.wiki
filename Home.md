@@ -11,3 +11,8 @@
 
 |![Baiana](https://github.com/lluckymou/BahiaMod/blob/master/NPCs/Baiana_Head.png?raw=true)<br>[NPCs](NPCs)|![Atabaque](https://github.com/lluckymou/BahiaMod/blob/master/Items/Weapons/Atabaque.png?raw=true)<br>[Weapons](Weapons)|![EshuCarpet](https://github.com/lluckymou/BahiaMod/blob/master/Items/Placeable/EshuCarpet.png?raw=true)<br>[Tiles](Tiles)|![OtherworldlyEssence](https://github.com/lluckymou/BahiaMod/blob/master/Items/OtherworldlyEssence.png?raw=true)<br>[Other](Other)|
 |-|-|-|-|
+
+## Disclaimer
+This mod has no intention to offend anyone. Research was made before its development and if you are Baiano and have any suggestions for the mod I'm completely open to hear them.
+
+Salve o Axé! Viva a Bahia!

@@ -1,4 +1,4 @@
-## 1.0.2
+## v1.0.2
 First public release.
 <br>*Notice: This version lacks proper testing (i.e. a complete summoner playthrough from start to finish), thus being susceptible to big changes.*
 
@@ -7,14 +7,14 @@ First public release.
 ! When eating an offering the message "Angry Spirit has Awoken" now appears
 ```
 
-## 1.0.1
+## v1.0.1
 ```diff
 + Baiana now sells Cooked Shrimp
 ! Class "OblationForOshumare" is now "OblationForOshunmare" (fixed misspelling)
 ! Baiana now sells Shiverthorn Seeds after defeating the Golem
 ```
 
-## 1.0
+## v1.0
 ```diff
 + Added Cords
 + Added 2 Atabaques

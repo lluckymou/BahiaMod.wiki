@@ -3,7 +3,7 @@
 Used in various crafting recipes.
 
 ## Sources
-* Good path: Doing quests for the [Baiana NPC](Baiana) until reaching the [Red Cord](Cords), when this item will be available for 2 Gold ![GoldCoin](https://github.com/lluckymou/BahiaMod/blob/master/Wiki/Gold_Coin.png?raw=true "Gold Coin");
+* Good path: Doing quests for the [Baiana NPC](Baiana) until reaching the [Red Cord](Red-Cord), when this item will be available for 2 Gold ![GoldCoin](https://github.com/lluckymou/BahiaMod/blob/master/Wiki/Gold_Coin.png?raw=true "Gold Coin");
 
 * Evil path: Angering the Orishas by eating [Offerings](Offering) and defeating [Angry Spirits](Angry-Spirit)
 <br>*For now there are no consequences on choosing the evil path, that may change in the future*.

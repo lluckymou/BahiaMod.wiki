@@ -4,7 +4,7 @@
 The Angry Spirit is summoned when eating an [Offering](Offering). It has 90HP and curses the player with a few seconds of Slowness debuff when spawned.
 
 ## Trivia
-Its sprite was based off a common depiction of [Eshu](https://en.wikipedia.org/wiki/Eshu).
+Its sprite was based off a depiction of [Eshu](https://en.wikipedia.org/wiki/Eshu).
 
 ## Drops
 | Icon  | Drops         | Qnt.  |

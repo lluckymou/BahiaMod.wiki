@@ -6,4 +6,4 @@
 <br>Sell Value: 52 Silver ![SilverCoin](https://github.com/lluckymou/BahiaMod/blob/master/Wiki/Silver_Coin.png?raw=true)
 
 ## Source:
-[Green Cord](Cords#green-cord)
+[Green Cord](Green-Cord)

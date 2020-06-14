@@ -1,5 +1,5 @@
 >![EshuCarpet](https://github.com/lluckymou/BahiaMod/blob/master/Items/Placeable/FlagOfBahia.png?raw=true "Flag Of Bahia")
-<br><br>Placed:<br> ![EshuCarpet](https://github.com/lluckymou/BahiaMod/blob/master/Wiki/FlagOfBahia.png?raw=true "Flag Of Bahia")
+<br><br>Placed:<br> ![EshuCarpet](https://github.com/lluckymou/BahiaMod/blob/master/Wiki/FlagOfBahia.gif?raw=true "Flag Of Bahia")
 **<br><br>Not to be confused with the US' flag**
 
 ## Source

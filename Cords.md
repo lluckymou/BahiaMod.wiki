@@ -1,4 +1,13 @@
-This mod revolves around the [Baiana NPC](Baiana), which will present you with Quests throught your progression. These quests reward you with Ropes (or "Cords" as they are called in capoeira), which grants you ever increasing minion damage and movement speed.
+This mod revolves around the [Baiana NPC](Baiana), which will present you with Quests throught your progression. These quests reward you with Ropes (or "Cords" as they are called in capoeira), which grants you ever increasing minion damage and movement speed. They are:
+* [Gray Cord](Gray-Cord)
+* [Orange Cord](Orange-Cord)
+* [Blue Cord](Blue-Cord)
+* [Green Cord](Green-Cord)
+* [Purple Cord](Purple-Cord)
+* [Brown Cord](Brown-Cord)
+* [Red Cord](Red-Cord)
+
+## Progression
 
 ## Gray Cord
 > ![GrayCord](https://raw.githubusercontent.com/lluckymou/BahiaMod/master/Items/Accessories/GrayCord.png?raw=true "Gray Cord")

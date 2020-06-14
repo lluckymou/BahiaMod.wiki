@@ -3,5 +3,5 @@
 |-|
 
 ## Enemies
-|![AngrySpirit](https://github.com/lluckymou/BahiaMod/blob/master/Wiki/AngrySpirit.png?raw=true)<br>[Angry<br>Spirit](NPCs)|
+|![AngrySpirit](https://github.com/lluckymou/BahiaMod/blob/master/Wiki/AngrySpirit.png?raw=true)<br>[Angry<br>Spirit](Angry-Spirit)|
 |-|

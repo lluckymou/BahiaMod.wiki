@@ -1,3 +1,15 @@
+## v1.0.4.1
+*Notice: This version lacks proper testing (i.e. a complete summoner playthrough from start to finish), thus being susceptible to big changes.*
+```diff
+! Fixed Atabaque Da Roda's scale property
+```
+
+## v1.0.4
+*Notice: This version lacks proper testing (i.e. a complete summoner playthrough from start to finish), thus being susceptible to big changes.*
+```diff
+! Downscaled some sprites
+```
+
 ## v1.0.3
 *Notice: This version lacks proper testing (i.e. a complete summoner playthrough from start to finish), thus being susceptible to big changes.*
 ```diff

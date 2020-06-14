@@ -4,7 +4,7 @@ ___
 
 ___
 - [**Home**](Home)
-- [Cords (Progression)](Cords)
+- [Progression](Cords)
 - [Weapons](Weapons)
 - [NPCs](NPCs)
 - [Tiles](Tiles)

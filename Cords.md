@@ -10,7 +10,7 @@ This mod revolves around the [Baiana NPC](Baiana), which will present you with Q
 ## Progression
 Or **Capoeira Lessons**, as they're called by the [Baiana NPC](Baiana).
 
-*To start taking lessons, you first have to buy a [Gray Cord](Gray-Cord) from the [Baiana](Baiana).*
+*To start taking lessons, you must have a [Gray Cord](Gray-Cord), which is bought from the [Baiana](Baiana) [NPC](NPCs).*
 
 |Name| Required Cord |Resulting Cord| Extra bonus(es) | Requirements|
 |:-|:-:|:-:|:-:|:-:|

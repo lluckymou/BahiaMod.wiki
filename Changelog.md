@@ -1,5 +1,5 @@
 ## 1.0.2
-First version released to the mod browser.
+First public pre-release (lacks further testing).
 ```diff
 ! Angry Spirit now spawns in multiplayer
 ! When eating an offering the message "Angry Spirit has Awoken" now appears

@@ -11,6 +11,17 @@
 + Angry Spirit boss
 ```
 
+## v1.0.8
+```diff
++ Boss music
++ Music box (Roda)
++ Olodum Staff (Drumstick minions)
+```
+
+## v1.0.9
+```diff
+```
+
 ## Other features planned for the far future
 ```diff
 ! Ninja-gear like abilities

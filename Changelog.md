@@ -1,3 +1,13 @@
+## v1.0.5
+(Planned update for 06/15/2020)
+
+*Notice: This version lacks proper testing (i.e. a complete summoner playthrough from start to finish), thus being susceptible to big changes.*
+
+```diff
++ Instruments can now be controlled manually
+! Changed Eshu carpet's placed sprite
+```
+
 ## v1.0.4.2
 *Notice: This version lacks proper testing (i.e. a complete summoner playthrough from start to finish), thus being susceptible to big changes.*
 

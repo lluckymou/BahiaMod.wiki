@@ -4,6 +4,7 @@
 ```diff
 + Instruments' sounds can be controlled manually
 ! Changed Eshu carpet's placed sprite
+! Faster Pandeiro UseSpeed
 ```
 
 ## v1.0.4.2

@@ -4,7 +4,7 @@
 *Notice: This version lacks proper testing (i.e. a complete summoner playthrough from start to finish), thus being susceptible to big changes.*
 
 ```diff
-+ Instruments can now be controlled manually
++ Instruments' sounds can be controlled manually
 ! Changed Eshu carpet's placed sprite
 ```
 

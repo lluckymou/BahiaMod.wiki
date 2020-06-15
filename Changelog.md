@@ -1,6 +1,4 @@
 ## v1.0.5
-**(Update scheduled for 06/15/2020)**
-
 *Notice: This version lacks proper testing (i.e. a complete summoner playthrough from start to finish), thus being susceptible to big changes.*
 
 ```diff

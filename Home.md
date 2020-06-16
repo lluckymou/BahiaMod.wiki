@@ -20,4 +20,6 @@ Click [here](https://forums.terraria.org/index.php?threads/bahiamod-%E2%80%93-a-
 ## Disclaimer
 This mod has no intention to offend anyone. Research was made before its development.
 
+*[Upcoming Features](Upcoming-Features)*
+
 Salve o Axé! Viva a Bahia!

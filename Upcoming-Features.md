@@ -1,5 +1,5 @@
 ## v1.0.6
-*This will be an unpublished release in the Mod Browser, and still has no planned release date.*
+**This is a planned update with no certain release date.**
 ```diff
 + Abadá (the capoeira version of a "kimono")
 ! Enhance Baiana's sprite
@@ -14,24 +14,22 @@
 ```
 
 ## v1.0.8
-*This will be an unpublished release in the Mod Browser, and still has no planned release date.*
+**This is a planned update with no certain release date.**
 ```diff
-+ Boss music
-+ Music box (Roda)
-+ Olodum Staff (Drumstick minions)
++ Olodum Staff (Drumstick minions) [unobtainable]
 ```
 
 ## v1.0.9
-*This will be an unpublished release in the Mod Browser, and still has no planned release date.*
+**This is a planned update with no certain release date.**
 ```diff
-+ Olorum Armor
-+ Sun Staff
-+ Iemanjá Armor
-+ Water Staff
-+ Oxumaré Armor
-+ Rain Staff
-+ Iansã Armor
-+ Wind Staff
++ Olorum Armor [unobtainable]
++ Sun Staff [unobtainable]
++ Iemanjá Armor [unobtainable]
++ Water Staff [unobtainable]
++ Oxumaré Armor [unobtainable]
++ Rain Staff [unobtainable]
++ Iansã Armor [unobtainable]
++ Wind Staff [unobtainable]
 ```
 
 ## v1.1 (Summoner overhaul!)

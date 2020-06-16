@@ -1,14 +1,9 @@
-## v1.0.6
-**This is a planned update with no certain release date.**
-```diff
-+ Abadá (the capoeira version of a "kimono")
-! Enhance Baiana's sprite
-```
-
 ## v1.0.7 (Angry Spirit boss!)
 **This is a planned update with no certain release date.**
 ```diff
 + Angry Spirit boss
++ Abadá (the capoeira version of a "kimono")
+! Enhance Baiana's sprite
 ! Rethink progression
 ! Summoner playthrough to balance the mod
 ```

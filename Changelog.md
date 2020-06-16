@@ -1,4 +1,4 @@
-## v1.0.5
+## v1.0.5 (playable instruments!)
 *Notice: This version lacks proper testing (i.e. a complete summoner playthrough from start to finish), thus being susceptible to big changes.*
 
 ```diff

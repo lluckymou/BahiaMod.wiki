@@ -34,7 +34,8 @@
 ```
 
 ## v1.1 (50 item update!)
-```
+**This is a planned update with no certain release date.**
+```diff
 + Ogum Hardmode Boss
 + Ogum Armor
 + Ogum's Spear

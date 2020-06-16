@@ -1,17 +1,19 @@
 ## v1.0.6
-**This is a planned update with no certain release date.**
+*This will be an unpublished release in the Mod Browser, and still has no planned release date.*
 ```diff
 + Abadá (the capoeira version of a "kimono")
 ! Enhance Baiana's sprite
 ```
 
-## v1.0.7
+## v1.0.7 (Angry Spirit boss!)
 **This is a planned update with no certain release date.**
 ```diff
+! Rethink progression
 + Angry Spirit boss
 ```
 
 ## v1.0.8
+*This will be an unpublished release in the Mod Browser, and still has no planned release date.*
 ```diff
 + Boss music
 + Music box (Roda)
@@ -19,7 +21,24 @@
 ```
 
 ## v1.0.9
+*This will be an unpublished release in the Mod Browser, and still has no planned release date.*
 ```diff
++ Olorum Armor
++ Sun Staff
++ Iemanjá Armor
++ Water Staff
++ Oxumaré Armor
++ Rain Staff
++ Iansã Armor
++ Wind Staff
+```
+
+## v1.1 (50 item update!)
+```
++ Ogum Hardmode Boss
++ Ogum Armor
++ Ogum's Spear
++ Ogum Carpet
 ```
 
 ## Other features planned for the far future

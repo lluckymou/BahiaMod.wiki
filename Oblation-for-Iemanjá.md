@@ -4,7 +4,7 @@
 ## Source
 | Station  | Materials      | Result |
 |:--------:|:--------------:|:------:|
-| ![Eshu Carpet](https://github.com/lluckymou/BahiaMod/blob/master/Items/Placeable/EshuCarpet.png?raw=true)<br>[Eshu Carpet](Eshu-Carpet) | [Offering](Offering)<br>[Fallen Star](https://terraria.gamepedia.com/Fallen_Star) x 2<br>[Otherworldly Essence](Otherworldly-Essence)| ![Oblation](https://github.com/lluckymou/BahiaMod/raw/master/Items/Consumable/OblationForYemoja.png?raw=true)<br>**Oblation for Iemanjá**
+| ![Eshu Carpet](https://github.com/lluckymou/BahiaMod/blob/master/Items/Placeable/EshuCarpet.png?raw=true)<br>[Eshu Carpet](Eshu-Carpet) | [Offering](Offering) x 2<br>[Fallen Star](https://terraria.gamepedia.com/Fallen_Star) x 2<br>[Otherworldly Essence](Otherworldly-Essence)| ![Oblation](https://github.com/lluckymou/BahiaMod/raw/master/Items/Consumable/OblationForYemoja.png?raw=true)<br>**Oblation for Iemanjá**
 
 ## Behavior
 If used during daytime, this item skips time to the beginning of night. However, if used at night, this item moves the moon to its mid-position (midnight).

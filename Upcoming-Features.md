@@ -33,7 +33,7 @@
 + Wind Staff
 ```
 
-## v1.1 (50 item update!)
+## v1.1 (2 bosses & 60 items!)
 **This is a planned update with no certain release date.**
 ```diff
 + Ogum Hardmode Boss

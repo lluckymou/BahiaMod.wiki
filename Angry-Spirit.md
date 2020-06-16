@@ -1,5 +1,5 @@
 >![AngrySpirit](https://github.com/lluckymou/BahiaMod/blob/master/Wiki/AngrySpirit.png?raw=true "Angry Spirit")
-<br>**HP:** 90<br>**Defense:** 5<br>**Knockback Resistance:** 50%
+<br>**HP:** 120<br>**Defense:** 16<br>**Knockback Resistance:** 50%
 
 The Angry Spirit is summoned when eating an [Offering](Offering). It has 90HP and curses the player with a few seconds of Slowness debuff when spawned.
 

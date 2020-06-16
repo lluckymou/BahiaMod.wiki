@@ -35,11 +35,11 @@
 ## v1.1 (Summoner overhaul!)
 **This is a planned update with no certain release date.**
 ```diff
-! Make all items added in previous versions obtainable
 + Ogum Hardmode Boss
 + Ogum Armor
 + Ogum's Spear
 + Ogum Carpet
+! Make all items added in previous versions obtainable
 ```
 
 ## Other features planned for the far future

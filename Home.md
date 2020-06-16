@@ -5,7 +5,7 @@
 
 *BahiaMod is a tModLoader (Terraria) mod. Its purpose is to add more content to the [Summoner](https://terraria.gamepedia.com/Guide:Class_setups) class, considered by many as "incomplete". This mod also adds the possibility to alter time and weather with items.*
 
-**Latest version of BahiaMod is [v1.0.5](https://github.com/lluckymou/BahiaMod/releases)** (*[View changelog](Changelog) | *[Upcoming Features](Upcoming-Features)*)*
+**Latest version of BahiaMod is [v1.0.6](https://github.com/lluckymou/BahiaMod/releases)** (*[View changelog](Changelog) | *[Upcoming Features](Upcoming-Features)*)*
 
 ## Quick Access
 |![GreenCord](https://github.com/lluckymou/BahiaMod/blob/master/Items/Accessories/GreenCord.png?raw=true)<br>[Progression (Cords)](Cords)|![Oblation](https://github.com/lluckymou/BahiaMod/blob/master/Items/Consumable/Offering.png?raw=true)<br>[Offerings](Offerings)|

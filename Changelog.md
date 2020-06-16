@@ -1,3 +1,14 @@
+## v1.0.6
+*Notice: This version lacks proper testing (i.e. a complete summoner playthrough from start to finish), thus being susceptible to big changes.*
+```diff
+! Angry Spirit's HP increased from 90 to 120
+! Angry Spirit's defence increased from 5 to 16
+! Angry Spirit's damage increased from 15 to 30
+! Oblations are a bit harder to craft to balance the game a little bit
+! Changed Offering's UseSound
+! Tweaked berimbau's sound
+```
+
 ## v1.0.5 (playable instruments!)
 *Notice: This version lacks proper testing (i.e. a complete summoner playthrough from start to finish), thus being susceptible to big changes.*
 

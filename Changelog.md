@@ -6,7 +6,7 @@
 ! Angry Spirit's damage increased from 15 to 30
 ! Oblations are a bit harder to craft to balance the game a little bit
 ! Changed Offering's UseSound
-! Tweaked berimbau's sound
+! Tweaked berimbaus' sounds
 ```
 
 ## v1.0.5 (playable instruments!)

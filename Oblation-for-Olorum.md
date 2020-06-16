@@ -4,7 +4,7 @@
 ## Source
 | Station  | Materials      | Result |
 |:--------:|:--------------:|:------:|
-| ![Eshu Carpet](https://github.com/lluckymou/BahiaMod/blob/master/Items/Placeable/EshuCarpet.png?raw=true)<br>[Eshu Carpet](Eshu-Carpet) | [Offering](Offering)<br>[Fallen Star](https://terraria.gamepedia.com/Fallen_Star) x 2<br>[Otherworldly Essence](Otherworldly-Essence)| ![Oblation](https://github.com/lluckymou/BahiaMod/raw/master/Items/Consumable/OblationForOlodumare.png?raw=true)<br>**Oblation for Olorum**
+| ![Eshu Carpet](https://github.com/lluckymou/BahiaMod/blob/master/Items/Placeable/EshuCarpet.png?raw=true)<br>[Eshu Carpet](Eshu-Carpet) | [Offering](Offering)  x 2<br>[Fallen Star](https://terraria.gamepedia.com/Fallen_Star) x 2<br>[Otherworldly Essence](Otherworldly-Essence)| ![Oblation](https://github.com/lluckymou/BahiaMod/raw/master/Items/Consumable/OblationForOlodumare.png?raw=true)<br>**Oblation for Olorum**
 
 ## Behavior
 If used during the night, this item skips time to the beginning of daytime. However, if used at daytime, this item moves the sun to its mid-position (midday).

@@ -33,7 +33,7 @@
 + Wind Staff
 ```
 
-## v1.1 (2 bosses & 60 items!)
+## v1.1 (Summoner overhaul!)
 **This is a planned update with no certain release date.**
 ```diff
 + Ogum Hardmode Boss

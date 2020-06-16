@@ -8,8 +8,8 @@
 ## v1.0.7 (Angry Spirit boss!)
 **This is a planned update with no certain release date.**
 ```diff
-! Rethink progression
 + Angry Spirit boss
+! Rethink progression
 ! Summoner playthrough to balance the mod
 ```
 

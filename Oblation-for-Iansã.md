@@ -4,7 +4,7 @@
 ## Source
 | Station  | Materials      | Result |
 |:--------:|:--------------:|:------:|
-| ![Eshu Carpet](https://github.com/lluckymou/BahiaMod/blob/master/Items/Placeable/EshuCarpet.png?raw=true)<br>[Eshu Carpet](Eshu-Carpet) | [Offering](Offering)<br>[Sand Block](https://terraria.gamepedia.com/Sand_Blocks) x 20<br>[Otherworldly Essence](Otherworldly-Essence)| ![Oblation](https://github.com/lluckymou/BahiaMod/raw/master/Items/Consumable/OblationForIansa.png?raw=true)<br>**Oblation for Iansã**
+| ![Eshu Carpet](https://github.com/lluckymou/BahiaMod/blob/master/Items/Placeable/EshuCarpet.png?raw=true)<br>[Eshu Carpet](Eshu-Carpet) | [Offering](Offering)  x 2<br>[Sand Block](https://terraria.gamepedia.com/Sand_Blocks) x 20<br>[Otherworldly Essence](Otherworldly-Essence)| ![Oblation](https://github.com/lluckymou/BahiaMod/raw/master/Items/Consumable/OblationForIansa.png?raw=true)<br>**Oblation for Iansã**
 
 ## Behavior
 This item toggles sandstorm when used. That is, if one is already happening and you wish to stop it you can call Oya to help you and stop that sandstorm.

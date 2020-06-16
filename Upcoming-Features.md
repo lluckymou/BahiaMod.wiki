@@ -10,6 +10,7 @@
 ```diff
 ! Rethink progression
 + Angry Spirit boss
+! Summoner playthrough to balance the mod
 ```
 
 ## v1.0.8
